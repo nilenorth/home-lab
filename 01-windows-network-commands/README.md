@@ -47,7 +47,3 @@ All pings got 4 out of 4 replies, so my network, internet, and DNS were working.
 - "Generic" in Device Manager can mean Windows is using a basic driver, not the right one for that part.
 - I got confused by the top address in nslookup. I thought it was my PC, but it's the DNS server, which is usually the router at home.
 
-## What I learned
-- Ping the router, then 8.8.8.8, then google.com. The first one that fails usually shows where the problem is.
-- If 8.8.8.8 works but google.com can't be found, it's DNS.
-- `* * *` in tracert is normal if later hops still answer.
